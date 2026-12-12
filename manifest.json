@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "sequence": 1,
+  "app": {},
+  "widgets": [
+    {
+      "id": "vertical-chat",
+      "version": "26.9.0",
+      "sha256": "b30210c15efdeb65157a95d7cb6cbbbaf163c2488741eff569d826c8015f2c3e",
+      "size": 70225,
+      "title": "Вертикальний чат",
+      "min_app_version": null,
+      "changelog": "Перший реліз",
+      "guide_slug": null
+    }
+  ]
+}
