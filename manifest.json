@@ -1,7 +1,14 @@
 {
   "format": 1,
-  "sequence": 3,
-  "app": {},
+  "sequence": 4,
+  "app": {
+    "windows": {
+      "version": "26.11.0",
+      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.11.0/SABURO_Widgets_26.11.0.zip",
+      "sha256": "9cccc98bc5aca2e49882f4f5496bebe4daab18b0ac5ba48e39b44e17256b2088",
+      "size": 1656282
+    }
+  },
   "widgets": [
     {
       "id": "vertical-chat",
