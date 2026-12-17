@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "sequence": 5,
+  "sequence": 6,
   "app": {
     "windows": {
-      "version": "26.11.1",
-      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.11.1/SABURO_Widgets_26.11.1.zip",
-      "sha256": "7cc64549486ee16a7f965b57251aa51c6c2488443f3702cf693cb022084a57b3",
-      "size": 1656153
+      "version": "26.12.0",
+      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.12.0/SABURO_Widgets_26.12.0.zip",
+      "sha256": "ce582447662e48f679accf85bd6da1c02bb5955dfdafb84214f6b5c96db259ad",
+      "size": 1657819
     }
   },
   "widgets": [
