@@ -1,24 +1,15 @@
-<div align="center">
+<div>
 
-# SABURO Widgets
+# SABURO™ | Віджети
 
-### Безкоштовна програма з віджетами для OBS, Twitch і YouTube
+### Безкоштовна програма з віджетами для OBS (Twitch і YouTube)
 
 Чат, сповіщення, інтерактиви й лічильники для вашого стріму - у **одній крихітній програмі для Windows**.
 Один клік, щоб додати віджет в OBS. Написана на **Rust**: швидка, легка, без реклами й без збору даних.
 
-[![Завантажити для Windows](https://img.shields.io/badge/%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/iamsaburo/saburo-widgets/releases/latest)
-[![Остання версія](https://img.shields.io/github/v/release/iamsaburo/saburo-widgets?style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F&color=8A2BE2)](https://github.com/iamsaburo/saburo-widgets/releases/latest)
-[![Сайт SABURO](https://img.shields.io/badge/%D0%A1%D0%B0%D0%B9%D1%82-saburo.s.gy-1f1f1f?style=for-the-badge)](https://saburo.s.gy)
-
-![Rust](https://img.shields.io/badge/Rust-%D1%88%D0%B2%D0%B8%D0%B4%D0%BA%D0%B0%20%D1%96%20%D0%BB%D0%B5%D0%B3%D0%BA%D0%B0-CE422B?logo=rust&logoColor=white)
-![OBS](https://img.shields.io/badge/OBS-Browser%20Source-302E31?logo=obsstudio&logoColor=white)
-![Twitch](https://img.shields.io/badge/Twitch-%D0%BF%D1%96%D0%B4%D1%82%D1%80%D0%B8%D0%BC%D1%83%D1%94%D1%82%D1%8C%D1%81%D1%8F-9146FF?logo=twitch&logoColor=white)
-![YouTube](https://img.shields.io/badge/YouTube-%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20Streamer.bot-FF0000?logo=youtube&logoColor=white)
+[![Остання версія](https://img.shields.io/github/v/release/iamsaburo/saburo-widgets?style=for-the-badge&label=%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F&color=238636)](https://github.com/iamsaburo/saburo-widgets/releases/latest)
 
 </div>
-
-<!-- Сюди варто додати скріншот панелі або GIF: ![Панель SABURO Widgets](docs/screenshot.png) -->
 
 ---
 
@@ -30,9 +21,8 @@
 2. Розпакуйте його в будь-яку теку, де ви можете створювати файли, наприклад `C:\SABURO`. Не в «Program Files».
 3. Запустіть **`SABURO_Widgets.exe`**. Вікна не буде: біля годинника з'явиться значок. Клацніть по ньому, і панель відкриється у вашому браузері.
 
-Установлювач і права адміністратора не потрібні. Щоб видалити програму, достатньо видалити теку.
-
-Більше інструментів для стрімерів, інструкції й новини: **[saburo.s.gy](https://saburo.s.gy)**.
+Прав адміністратора не потрібні.
+Щоб видалити програму, достатньо видалити теку.
 
 > **Windows показала «Windows захистила ваш ПК»?** Це нормально для нових програм без платного сертифіката видавця. Натисніть **«Докладніше» → «Все одно виконати»**. Щоб переконатися, що файл справжній, порівняйте контрольну суму: у PowerShell виконайте `Get-FileHash .\SABURO_Widgets.exe -Algorithm SHA256`. Правильне значення записане в `README.txt` усередині архіву.
 
@@ -40,7 +30,7 @@
 
 ## Що це
 
-**SABURO Widgets** - це невелика програма, яка запускає **віджети для OBS Studio** на вашому комп'ютері. Вона отримує події вашого каналу (чат, фоловери, підписки, бітси, рейди, нагороди) і показує їх у красивих віджетах. Додається віджет в OBS як звичайне джерело **Browser**: одне посилання - і готово.
+**SABURO Widgets** - це невелика програма, яка запускає **віджети для OBS Studio** на вашому комп'ютері. Вона отримує події вашого каналу (чат, фоловери, підписки, бітси, рейди, нагороди) і показує їх у красивих віджетах. Додається віджет в OBS як звичайне джерело **Барузер**: одне посилання - і готово.
 
 Віджетів у галереї буде все більше: чати, сповіщення, ігри для глядачів, лічильники та інструменти. Усі вони підключаються й налаштовуються однаково, з однієї панелі.
 
@@ -49,7 +39,7 @@
 1. **Підключіть канал.** У розділі «Підключення» увійдіть через Twitch (програма просить лише права на перегляд). YouTube підключається через Streamer.bot.
 2. **Встановіть віджет.** «Галерея віджетів» → «Встановити».
 3. **Налаштуйте під себе.** Кнопка «Налаштувати» відкриває редактор із живим переглядом. Віджет можна клонувати з іншими налаштуваннями.
-4. **Додайте в OBS.** Натисніть «Посилання для OBS», у OBS створіть джерело **Browser**, вставте посилання, вкажіть розмір. Готово!
+4. **Додайте в OBS.** Натисніть «Посилання для OBS», у OBS створіть джерело **Барузер**, вставте посилання, вкажіть розмір. Готово!
 
 ---
 
@@ -86,58 +76,17 @@
 | | |
 |---|---|
 | Система | Windows 10 або 11 (64-bit) |
-| Програма для стрімінгу | OBS Studio (джерело **Browser**) |
+| Програма для стрімінгу | OBS Studio (джерело **Барузер**) |
 | Twitch | Акаунт каналу, вхід через код пристрою |
 | YouTube | Streamer.bot (WebSocket-сервер) |
 | Інтернет | Потрібен для входу, оновлень і завантаження нових віджетів |
 
-## Вартість і членство
-
-Сама програма **безкоштовна**. Уже встановлені віджети працюють завжди. Учасники спільноти SABURO™ (Telegram або Discord) додатково отримують нові віджети й оновлення, можуть змінювати налаштування та створювати клони. Підключення акаунта займає хвилину: розділ «Підключення» → «Ліцензія».
-
-## Часті запитання
-
-<details>
-<summary><b>Чи потрібно оновлювати джерело в OBS вручну?</b></summary>
-
-Ні. Після «Зберегти» й після встановлення нової версії віджета відкриті в OBS джерела оновлюються самі. Якщо програму перезапустили чи оновили, джерела перезавантажуються, щойно вона знову на зв'язку. Єдиний виняток: якщо OBS запустили раніше за програму, оновіть джерело один раз вручну (ПКМ → «Оновити») або запускайте програму першою.
-</details>
-
-<details>
-<summary><b>Чи навантажує програма комп'ютер під час гри?</b></summary>
-
-Майже ні: вона написана на Rust, займає мало пам'яті й спить, коли жоден віджет не відкрито. Основне навантаження створюють самі віджети в OBS, як і будь-які джерела Browser.
-</details>
-
-<details>
-<summary><b>Чи працює з YouTube?</b></summary>
-
-Так, через Streamer.bot: у розділі «Підключення» → «YouTube» програма показує, як це налаштувати. Чат і події YouTube потрапляють у ті самі віджети, що й Twitch.
-</details>
-
-<details>
-<summary><b>Скільки комп'ютерів можна підключити?</b></summary>
-
-До п'яти. Непотрібний комп'ютер можна відключити в «Підключення» → «Ліцензія».
-</details>
-
-<details>
-<summary><b>З ким спілкується програма?</b></summary>
-
-Лише з потрібними серверами, і лише коли це потрібно: Twitch (вхід і події каналу), сервер членства спільноти, GitHub (підписаний список віджетів і нові версії). Повний перелік є в розділі «Про програму» → «Додаткова інформація».
-</details>
-
-<details>
-<summary><b>Як повністю видалити програму?</b></summary>
-
-Відключіть комп'ютер у «Підключення» → «Ліцензія», вийдіть із програми через значок у треї, видаліть теку програми й записи «SABURO Widgets» у «Диспетчері облікових даних» Windows. Також відключіть програму на [twitch.tv/settings/connections](https://www.twitch.tv/settings/connections).
-</details>
 
 ## Безпека
 
 Коротко про захист - у файлі `SECURITY.txt` в архіві. Знайшли вразливість? Будь ласка, напишіть автору **в особисті повідомлення** (Telegram або Discord), а не в загальні чати.
 
-## Спільнота й підтримка
+## Спільнота і підтримка
 
 - Сайт: **[saburo.s.gy](https://saburo.s.gy)**
 - Telegram: [t.me/saburo_ua](https://t.me/saburo_ua)
@@ -146,16 +95,3 @@
 - YouTube: [youtube.com/@saburo_ua](https://youtube.com/@saburo_ua)
 - TikTok: [tiktok.com/@saburo_ua](https://tiktok.com/@saburo_ua)
 
-Хочете підтримати проект? Додайте банер нашої спільноти в опис свого каналу: банери й інструкція є в самій програмі (розділ «Інше» → «Підтримати») та на сайті.
-
----
-
-## English summary
-
-**SABURO Widgets** is a free, portable Windows tray app (about 3.4 MB, written in Rust) that runs stream widgets for **OBS Studio** locally and feeds them real-time **Twitch** events and chat (EventSub). **YouTube** chat and events are connected through **Streamer.bot**. Install a widget from the built-in gallery, copy its link, add it to OBS as a **Browser Source**: done. OBS sources refresh automatically when you save settings, when a widget updates, and when the app comes back online. No telemetry, no ads, read-only Twitch permissions, signed updates (Ed25519 / minisign), installed widgets keep working offline. The interface is in Ukrainian.
-
-**Download:** [github.com/iamsaburo/saburo-widgets/releases/latest](https://github.com/iamsaburo/saburo-widgets/releases/latest)
-
-<sub>Ключові слова: віджети для OBS, віджети для стрімерів, чат для OBS, сповіщення Twitch, віджети Twitch, віджети YouTube, OBS Browser Source, Streamer.bot, Twitch EventSub, програма для стрімерів, безкоштовні віджети, портативна програма Windows, Rust.</sub>
-
-<sub>SABURO™ — спільнота українських стрімерів.</sub>
