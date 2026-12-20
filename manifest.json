@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "sequence": 8,
+  "sequence": 9,
   "app": {
     "windows": {
       "version": "26.12.2",
@@ -11,6 +11,16 @@
     }
   },
   "widgets": [
+    {
+      "id": "twitch-sound-emotes",
+      "version": "26.7.0",
+      "sha256": "9927d24f7895c18b5ce93bbdfcec97b79f72fe75d73f97493bd3e879b1d89202",
+      "size": 544175,
+      "title": "twitch-sound-emotes",
+      "min_app_version": null,
+      "changelog": "",
+      "guide_slug": null
+    },
     {
       "id": "vertical-chat",
       "version": "26.9.0",
