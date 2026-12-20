@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "sequence": 9,
+  "sequence": 10,
   "app": {
     "windows": {
       "version": "26.12.2",
@@ -19,7 +19,19 @@
       "title": "twitch-sound-emotes",
       "min_app_version": null,
       "changelog": "",
-      "guide_slug": null
+      "guide_slug": null,
+      "info": ""
+    },
+    {
+      "id": "twitch-sound-emotes",
+      "version": "26.7.1",
+      "sha256": "9927d24f7895c18b5ce93bbdfcec97b79f72fe75d73f97493bd3e879b1d89202",
+      "size": 544175,
+      "title": "Звукові Twitch Емоути",
+      "min_app_version": "26.12.2",
+      "changelog": "Додано інфо панель",
+      "guide_slug": null,
+      "info": "Тепер кожен з ваших **Twitch емоутів** може мати свій **звук**, який прозвучить як тільки хтось використає його в чаті. <br>\nОдні спамлять 😄 - і лунає сміх, інші 💛 - і чутно як б'ється серце.\n\n## ОСНОВНІ ФУНКЦІЇ\n> 🎵 До 15 емоутів <br>\n> ✨ Емоути з'являються на екрані <br>\n> 🔊 Керування гучністю <br>\n> 🚀 Підтримка анімованих емоутів"
     },
     {
       "id": "vertical-chat",
@@ -29,7 +41,8 @@
       "title": "Вертикальний чат",
       "min_app_version": null,
       "changelog": "Перший реліз",
-      "guide_slug": null
+      "guide_slug": null,
+      "info": ""
     },
     {
       "id": "vertical-chat",
@@ -39,7 +52,8 @@
       "title": "Вертикальний чат",
       "min_app_version": null,
       "changelog": "Невелике виправлення.",
-      "guide_slug": null
+      "guide_slug": null,
+      "info": ""
     },
     {
       "id": "vertical-chat",
@@ -49,7 +63,8 @@
       "title": "Вертикальний чат",
       "min_app_version": null,
       "changelog": "Перевірка Studio",
-      "guide_slug": null
+      "guide_slug": null,
+      "info": ""
     }
   ]
 }
