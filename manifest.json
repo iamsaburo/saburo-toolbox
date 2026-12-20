@@ -1,12 +1,13 @@
 {
   "format": 1,
-  "sequence": 7,
+  "sequence": 8,
   "app": {
     "windows": {
-      "version": "26.12.1",
-      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.12.1/SABURO_Widgets_26.12.1.zip",
-      "sha256": "5da5440d70ab2b81d11f3dc18ee971db0be51dbc3473c0fe6b2d93e735613f96",
-      "size": 1754836
+      "version": "26.12.2",
+      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.12.2/SABURO_Widgets_26.12.2.zip",
+      "sha256": "95ccd02ff95ad9138594772bc2c3455a5e203b73c4abd0c1fc20de6df00af363",
+      "size": 1766616,
+      "changelog": "• Нові сповіщення Windows\n• Вимкнення сповіщень у треї\n• Вікно «що змінилось» після оновлення"
     }
   },
   "widgets": [
