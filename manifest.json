@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "sequence": 11,
+  "sequence": 12,
   "app": {
     "windows": {
-      "version": "26.12.2",
-      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.12.2/SABURO_Widgets_26.12.2.zip",
-      "sha256": "95ccd02ff95ad9138594772bc2c3455a5e203b73c4abd0c1fc20de6df00af363",
-      "size": 1766616,
-      "changelog": "• Нові сповіщення Windows\n• Вимкнення сповіщень у треї\n• Вікно «що змінилось» після оновлення"
+      "version": "26.12.3",
+      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.12.3/SABURO_Widgets_26.12.3.zip",
+      "sha256": "43d0a94c7ee43efbe247ef35b59412cb0cfb65b51077717d302c5a7715c4eab0",
+      "size": 1819109,
+      "changelog": "## Нове\n- Інструкції встановлення віджетів\n- Встановлені віджети в Галереї позначені як «Встановлено»\n- Вкладки програми й редактора показують назву віджета та клона.\n- Сторінка Twitch у «Підключеннях» у такому ж вигляді, як YouTube і Streamer.bot.\n\n## Виправлено\n- Назва віджета в редакторі збігається з назвою на сторінках віджетів\n- Чіткість тексту для різних DPI в системному трей.\n- Відображення активних підключень в верхньому меню.\n- Клони теж показуються з іконкою віджета."
     }
   },
   "widgets": [
