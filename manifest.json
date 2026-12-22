@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "sequence": 23,
+  "sequence": 24,
   "app": {
     "windows": {
-      "version": "26.12.4",
-      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.12.4/SABURO_Widgets_26.12.4.zip",
-      "sha256": "df74da87b9e03c8b0ca04278495064c8ed597fc2bbb9da4e18f6bdf453b6c6a2",
-      "size": 1819639,
-      "changelog": "## Нове\n- Програма розпізнає, чи запущений Streamer.bot\n\n## Виправлено\n- У вікні встановленого віджета вкладка з інструкцією показує посилання OBS окремо для кожного клона.\n- YouTube більше не показує «спить», коли Streamer.bot вимкнений."
+      "version": "26.12.5",
+      "url": "https://github.com/iamsaburo/saburo-widgets/releases/download/v26.12.5/SABURO_Widgets_26.12.5.zip",
+      "sha256": "68b1dea41a8e84d2db7af7c34499652d4e3dd5f92c73c520a04c75d1f0c1d98c",
+      "size": 1819843,
+      "changelog": "## Нове\n- Додано динамічну кнопку \"Налаштування віджета\" для інструкцій\n\n## Додатково\n- Вдосконалено систему публікації віджетів"
     }
   },
   "widgets": [
