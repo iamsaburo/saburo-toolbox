@@ -25,6 +25,6 @@
 
 ---
 
-5. **Налаштуй** віджет під себе і `Збережи` налаштування
+4. **Налаштуй** віджет під себе і `Збережи` налаштування
 
-<a class="btn" href="http://127.0.0.1:47380/editor?widget=twitch-sound-emotes"><span class="btn-icon-visual">open_in_new</span><span class="btn-label">Налаштування віджета</span></a>
+<widget-settings></widget-settings>
