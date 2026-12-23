@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "sequence": 25,
+  "sequence": 26,
   "app": {
     "windows": {
-      "version": "26.12.6",
-      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.6/SABURO_Toolbox_26.12.6.zip",
-      "sha256": "a00e2040c1a7aec4ba6603b218063c5454cd503b158374c94ebec6bdd8a8881f",
-      "size": 1825771,
-      "changelog": "## Нове\n- Зміна назви на SABURO Toolbox\n- Нові сторінки: OBS Скрипти і Команди\n- Нова сторінки підключення - \"Бот-аккаунт\""
+      "version": "26.12.7",
+      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.7/SABURO_Toolbox_26.12.7.zip",
+      "sha256": "609572b119adc955d18348e264fb9c7c0a69cc359e648e70ebfa15bb54bf5fe0",
+      "size": 1828843,
+      "changelog": "## Виправлено\n- Програма зберігає тільки 3 останні версії віджета, а не безкінечну кількість"
     }
   },
   "widgets": [
