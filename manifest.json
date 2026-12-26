@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "sequence": 35,
+  "sequence": 36,
   "app": {
     "windows": {
       "version": "26.12.8",
@@ -428,5 +428,22 @@
         "size": 4229
       }
     }
-  ]
+  ],
+  "order": {
+    "widgets": [
+      "vertical-chat",
+      "horizontal-chat",
+      "twitch-sound-emotes",
+      "word-guesser",
+      "emoji-movie-guesser",
+      "avatar-keychain",
+      "catch-the-number",
+      "tamagotchi",
+      "chat-pixel-art",
+      "schedule",
+      "to-do",
+      "friend-stream-alert"
+    ],
+    "scripts": []
+  }
 }
