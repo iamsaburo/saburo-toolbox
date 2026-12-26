@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "sequence": 43,
+  "sequence": 44,
   "app": {
     "windows": {
-      "version": "26.12.10",
-      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.10/SABURO_Toolbox_26.12.10.zip",
-      "sha256": "c26c7ccb7acbf5be8e7480c1f3c1ab474f69ad3703fb11fd5892cb5e56d49731",
-      "size": 2203024,
-      "changelog": "## Виправлено\n- Виправлено код редактора скриптів"
+      "version": "26.12.11",
+      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.11/SABURO_Toolbox_26.12.11.zip",
+      "sha256": "f383b2d7a28bd7ebfe347a49001bb8bc656014fcacb25cd1290b6017bf43908f",
+      "size": 2203221,
+      "changelog": "## Нове\n- Індикатори оновлення"
     }
   },
   "widgets": [
