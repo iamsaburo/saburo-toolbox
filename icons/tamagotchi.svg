@@ -1,12 +1,29 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="80" viewBox="0 0 80 80">
-  <title>icon-6.svg</title>
-  <g id="Layer_1" data-name="Layer 1">
-    <path d="M25.667 11.667 L25.667 7 L54.333 7 L54.333 11.667 L59 11.667 L59 16.333 L63.667 16.333 L63.667 21 L68.333 21 L68.333 30.333 L73 30.333 L73 59 L68.333 59 L68.333 63.667 L63.667 63.667 L63.667 68.333 L59 68.333 L59 73 L21 73 L21 68.333 L16.333 68.333 L16.333 63.667 L11.667 63.667 L11.667 59 L7 59 L7 30.333 L11.667 30.333 L11.667 21 L16.333 21 L16.333 16.333 L21 16.333 L21 11.667 Z M35.667 31 L35.667 35 L39.667 35 L39.667 31 Z" fill="#191919"/>
-    <polygon points="58.667,54 63.333,54 63.333,58.667 58.667,58.667 58.667,63.333 54,63.333 54,68 26,68 26,63.333 21.333,63.333 21.333,58.667 16.667,58.667 16.667,54 26,54 26,58.667 30.667,58.667 30.667,63.333 44.667,63.333 44.667,54 49.333,54 49.333,49.333 58.667,49.333" fill="#ffffff"/>
-    <rect x="12" y="35.333" width="4.667" height="18.667" fill="#ffffff"/>
-    <polygon points="30.667,40 35.333,40 35.333,44.667 40,44.667 40,54 30.667,54 30.667,49.333 26,49.333 26,35.333 30.667,35.333" fill="#ffffff"/>
-    <polygon points="54,21.333 58.667,21.333 58.667,26 63.333,26 63.333,35.333 68,35.333 68,54 63.333,54 63.333,44.667 54,44.667 54,40 49.333,40 49.333,35.333 44.667,35.333 44.667,21.333 49.333,21.333 49.333,16.667 54,16.667" fill="#ffffff"/>
-    <polygon points="49.333,16.667 35.333,16.667 35.333,26 30.667,26 30.667,30.667 21.333,30.667 21.333,35.333 16.667,35.333 16.667,26 21.333,26 21.333,21.333 26,21.333 26,16.667 30.667,16.667 30.667,12 49.333,12" fill="#ffffff"/>
-  </g>
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M58.6667 54H63.3333V58.6667H58.6667V63.3333H54V68H26V63.3333H21.3333V58.6667H16.6667V54H26V58.6667H30.6667V63.3333H44.6667V54H49.3333V49.3333H58.6667V54Z" fill="url(#paint0_linear_42_35)"/>
+<path d="M16.6667 54H12V35.3333H16.6667V54Z" fill="url(#paint1_linear_42_35)"/>
+<path d="M30.6667 40H35.3333V44.6667H40V54H30.6667V49.3333H26V35.3333H30.6667V40Z" fill="url(#paint2_linear_42_35)"/>
+<path d="M54 21.3333H58.6667V26H63.3333V35.3333H68V54H63.3333V44.6667H54V40H49.3333V35.3333H44.6667V21.3333H49.3333V16.6667H54V21.3333Z" fill="url(#paint3_linear_42_35)"/>
+<path d="M49.3333 16.6667H35.3333V26H30.6667V30.6667H21.3333V35.3333H16.6667V26H21.3333V21.3333H26V16.6667H30.6667V12H49.3333V16.6667Z" fill="url(#paint4_linear_42_35)"/>
+<defs>
+<linearGradient id="paint0_linear_42_35" x1="50.6945" y1="6.11074" x2="40" y2="68" gradientUnits="userSpaceOnUse">
+<stop offset="0.0715389" stop-color="white"/>
+<stop offset="1" stop-color="#FFE4CF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_42_35" x1="50.6945" y1="6.11074" x2="40" y2="68" gradientUnits="userSpaceOnUse">
+<stop offset="0.0715389" stop-color="white"/>
+<stop offset="1" stop-color="#FFE4CF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_42_35" x1="50.6945" y1="6.11074" x2="40" y2="68" gradientUnits="userSpaceOnUse">
+<stop offset="0.0715389" stop-color="white"/>
+<stop offset="1" stop-color="#FFE4CF"/>
+</linearGradient>
+<linearGradient id="paint3_linear_42_35" x1="50.6945" y1="6.11074" x2="40" y2="68" gradientUnits="userSpaceOnUse">
+<stop offset="0.0715389" stop-color="white"/>
+<stop offset="1" stop-color="#FFE4CF"/>
+</linearGradient>
+<linearGradient id="paint4_linear_42_35" x1="50.6945" y1="6.11074" x2="40" y2="68" gradientUnits="userSpaceOnUse">
+<stop offset="0.0715389" stop-color="white"/>
+<stop offset="1" stop-color="#FFE4CF"/>
+</linearGradient>
+</defs>
 </svg>
