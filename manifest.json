@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "sequence": 33,
+  "sequence": 34,
   "app": {
     "windows": {
       "version": "26.12.7",
@@ -24,6 +24,10 @@
       "setup": {
         "sha256": "7ce33fd313fa3b133ea9e9ac87eb862c74d91d51bb867b96c265b952772bdb69",
         "size": 1431
+      },
+      "icon": {
+        "sha256": "5932d240836e13127e61dc6fe16777adbf7f45812a12f06478e0b3d3e03a1ffa",
+        "size": 1320
       }
     },
     {
@@ -39,6 +43,10 @@
       "setup": {
         "sha256": "05a9a4ac3f7378134bb7b2ff033e8b6f5ae42c59be9a8272c713a0926a5d31bd",
         "size": 944
+      },
+      "icon": {
+        "sha256": "a59847fdd5c2c3e3c3ef904d7e563555c3cd07c1ead83b8d541a7b4df85e8c30",
+        "size": 3701
       }
     },
     {
@@ -54,6 +62,10 @@
       "setup": {
         "sha256": "b526cd3d81d64f11ee17e06892cbd1234a8e8b6f6442e96b88c77ce0d06f30a0",
         "size": 942
+      },
+      "icon": {
+        "sha256": "62c881c649b605b2b9f30edf6463f5b2025f51beb258f672edc0a21ec0a4214f",
+        "size": 3674
       }
     },
     {
@@ -69,6 +81,10 @@
       "setup": {
         "sha256": "5165730da19a1c79891ab670490cd56aef5c394a67a6f2c0bf3c9f93233c2a29",
         "size": 943
+      },
+      "icon": {
+        "sha256": "e62c51e6aed99c6d8b590738c22e85f2a9e504730084361069332e66cf634981",
+        "size": 4213
       }
     },
     {
@@ -84,6 +100,10 @@
       "setup": {
         "sha256": "a4eaac1032805c824e4f84d156d46948a09cf56794ecf7fa560a108f4db075ea",
         "size": 943
+      },
+      "icon": {
+        "sha256": "89dd3604e3b600f122e0b4605c85863f4f2e2096914dce9ec066b50a7e8adba7",
+        "size": 2987
       }
     },
     {
@@ -99,6 +119,10 @@
       "setup": {
         "sha256": "22461febbf0d40807c43ef0cb0d6028af4ad156e3aacce6f599a3594161afee6",
         "size": 1105
+      },
+      "icon": {
+        "sha256": "b6bf76e7839511382a4ca6e47e14e590ffda221c8ee2a31e6ef7c9f4957c58b1",
+        "size": 3412
       }
     },
     {
@@ -114,6 +138,10 @@
       "setup": {
         "sha256": "5165730da19a1c79891ab670490cd56aef5c394a67a6f2c0bf3c9f93233c2a29",
         "size": 943
+      },
+      "icon": {
+        "sha256": "b6bf76e7839511382a4ca6e47e14e590ffda221c8ee2a31e6ef7c9f4957c58b1",
+        "size": 3412
       }
     },
     {
@@ -129,6 +157,10 @@
       "setup": {
         "sha256": "7cb5a7b74bd2f5779820d1bb70816ff966e8032243c3949eca5450f316d047ec",
         "size": 943
+      },
+      "icon": {
+        "sha256": "a7151e72da4da6b3f8b8054adbd9ff4e13b147fcb1dcf07217d4b2ee7f71ec69",
+        "size": 1776
       }
     },
     {
@@ -144,6 +176,10 @@
       "setup": {
         "sha256": "9f91c19e03058619058923ddc6cb2762f046be023f5ffc7ef54aee5d738d5fde",
         "size": 942
+      },
+      "icon": {
+        "sha256": "0c676ed991145f544f46b2cbe40d6c37e0e66feb51aaf40b552ab7ceff9ba3ed",
+        "size": 1693
       }
     },
     {
@@ -159,6 +195,10 @@
       "setup": {
         "sha256": "05a9a4ac3f7378134bb7b2ff033e8b6f5ae42c59be9a8272c713a0926a5d31bd",
         "size": 944
+      },
+      "icon": {
+        "sha256": "263b3e2a8828d9709742c77c272ff37032c955364e48f18c46215b852fe2cefd",
+        "size": 1601
       }
     },
     {
@@ -170,7 +210,11 @@
       "min_app_version": null,
       "changelog": "",
       "guide_slug": null,
-      "info": ""
+      "info": "",
+      "icon": {
+        "sha256": "d2b9af2bcaf1c3034bf78f218cc920a1802a37447a44131505e620619cbf076d",
+        "size": 2707
+      }
     },
     {
       "id": "twitch-sound-emotes",
@@ -181,7 +225,11 @@
       "min_app_version": "26.12.2",
       "changelog": "Додано інфо панель",
       "guide_slug": null,
-      "info": "Тепер кожен з ваших **Twitch емоутів** може мати свій **звук**, який прозвучить як тільки хтось використає його в чаті. <br>\nОдні спамлять 😄 - і лунає сміх, інші 💛 - і чутно як б'ється серце.\n\n## ОСНОВНІ ФУНКЦІЇ\n> 🎵 До 15 емоутів <br>\n> ✨ Емоути з'являються на екрані <br>\n> 🔊 Керування гучністю <br>\n> 🚀 Підтримка анімованих емоутів"
+      "info": "Тепер кожен з ваших **Twitch емоутів** може мати свій **звук**, який прозвучить як тільки хтось використає його в чаті. <br>\nОдні спамлять 😄 - і лунає сміх, інші 💛 - і чутно як б'ється серце.\n\n## ОСНОВНІ ФУНКЦІЇ\n> 🎵 До 15 емоутів <br>\n> ✨ Емоути з'являються на екрані <br>\n> 🔊 Керування гучністю <br>\n> 🚀 Підтримка анімованих емоутів",
+      "icon": {
+        "sha256": "d2b9af2bcaf1c3034bf78f218cc920a1802a37447a44131505e620619cbf076d",
+        "size": 2707
+      }
     },
     {
       "id": "twitch-sound-emotes",
@@ -196,6 +244,10 @@
       "setup": {
         "sha256": "e06f6aa98e74d935c3d83377bd68ed58aeb690683d2b35ff9bbe4f1639b029aa",
         "size": 3066
+      },
+      "icon": {
+        "sha256": "d2b9af2bcaf1c3034bf78f218cc920a1802a37447a44131505e620619cbf076d",
+        "size": 2707
       }
     },
     {
@@ -211,6 +263,10 @@
       "setup": {
         "sha256": "fcb1dd21d627d41ef9d2f0a7433c5ef934b2eea0f812c3d0692b16dca758df33",
         "size": 1147
+      },
+      "icon": {
+        "sha256": "d2b9af2bcaf1c3034bf78f218cc920a1802a37447a44131505e620619cbf076d",
+        "size": 2707
       }
     },
     {
@@ -226,6 +282,10 @@
       "setup": {
         "sha256": "5356aaceb88f6da89e14f39390432b36a426e631331c4feab58f74d12f51ffd6",
         "size": 981
+      },
+      "icon": {
+        "sha256": "d2b9af2bcaf1c3034bf78f218cc920a1802a37447a44131505e620619cbf076d",
+        "size": 2707
       }
     },
     {
@@ -237,7 +297,11 @@
       "min_app_version": null,
       "changelog": "Перший реліз",
       "guide_slug": null,
-      "info": ""
+      "info": "",
+      "icon": {
+        "sha256": "e2acca312e5707c6c617c7573fc1c016de589e1e02b6b9f52e75af5ce45ab134",
+        "size": 2581
+      }
     },
     {
       "id": "vertical-chat",
@@ -248,7 +312,11 @@
       "min_app_version": null,
       "changelog": "Невелике виправлення.",
       "guide_slug": null,
-      "info": ""
+      "info": "",
+      "icon": {
+        "sha256": "e2acca312e5707c6c617c7573fc1c016de589e1e02b6b9f52e75af5ce45ab134",
+        "size": 2581
+      }
     },
     {
       "id": "vertical-chat",
@@ -259,7 +327,11 @@
       "min_app_version": null,
       "changelog": "Перевірка Studio",
       "guide_slug": null,
-      "info": ""
+      "info": "",
+      "icon": {
+        "sha256": "e2acca312e5707c6c617c7573fc1c016de589e1e02b6b9f52e75af5ce45ab134",
+        "size": 2581
+      }
     },
     {
       "id": "vertical-chat",
@@ -274,6 +346,10 @@
       "setup": {
         "sha256": "6865dbe0281131c1efdcc5bc700091f390e35b343110bce337c9da5e1c4ece67",
         "size": 1103
+      },
+      "icon": {
+        "sha256": "e2acca312e5707c6c617c7573fc1c016de589e1e02b6b9f52e75af5ce45ab134",
+        "size": 2581
       }
     },
     {
@@ -289,6 +365,10 @@
       "setup": {
         "sha256": "6865dbe0281131c1efdcc5bc700091f390e35b343110bce337c9da5e1c4ece67",
         "size": 1103
+      },
+      "icon": {
+        "sha256": "e2acca312e5707c6c617c7573fc1c016de589e1e02b6b9f52e75af5ce45ab134",
+        "size": 2581
       }
     },
     {
@@ -304,6 +384,10 @@
       "setup": {
         "sha256": "6865dbe0281131c1efdcc5bc700091f390e35b343110bce337c9da5e1c4ece67",
         "size": 1103
+      },
+      "icon": {
+        "sha256": "e2acca312e5707c6c617c7573fc1c016de589e1e02b6b9f52e75af5ce45ab134",
+        "size": 2581
       }
     },
     {
@@ -319,6 +403,10 @@
       "setup": {
         "sha256": "b55d5e2b30d8b1e705acfc75404428b57909b40fab3a1d2187f7811850463ae3",
         "size": 943
+      },
+      "icon": {
+        "sha256": "e2acca312e5707c6c617c7573fc1c016de589e1e02b6b9f52e75af5ce45ab134",
+        "size": 2581
       }
     },
     {
@@ -334,6 +422,10 @@
       "setup": {
         "sha256": "05a9a4ac3f7378134bb7b2ff033e8b6f5ae42c59be9a8272c713a0926a5d31bd",
         "size": 944
+      },
+      "icon": {
+        "sha256": "246481bb3c12abb96b8b443509c7d8698531c8a1793c60cc56de1181c1e23bc1",
+        "size": 4229
       }
     }
   ]
