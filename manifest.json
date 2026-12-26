@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "sequence": 37,
+  "sequence": 38,
   "app": {
     "windows": {
-      "version": "26.12.8",
-      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.8/SABURO_Toolbox_26.12.8.zip",
-      "sha256": "d790bea00805f13a247ec356ef3f43a82c86e080ff9c98314d5aaa60c0202b62",
-      "size": 2172442,
-      "changelog": "## Нове\n- Нова головна сторінка\n- Можна підключити окремого бота для Twitch або YouTube\n- Віджети тепер уміють писати в чат (Оновлення самих віджетів будуть згодом)\n- У редакторі віджета видно, що саме він пише в чат\n\n## Додатково\n- Сторінки Twitch і YouTube стали простішими\n- Оновлено вигляд редактора, вікон і карток\n- Скоро: OBS Скрипти та Чат-бот"
+      "version": "26.12.9",
+      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.9/SABURO_Toolbox_26.12.9.zip",
+      "sha256": "1f9b9bfa7d9e166e86d2ebebaf7f6a749b4a7014f1947a4b1ed5a43bfed58457",
+      "size": 2172964,
+      "changelog": "## Виправлено\n- Виправлено блокування назв файлів"
     }
   },
   "widgets": [
