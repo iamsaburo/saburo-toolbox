@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "sequence": 60,
+  "sequence": 61,
   "app": {
     "windows": {
-      "version": "26.12.11",
-      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.11/SABURO_Toolbox_26.12.11.zip",
-      "sha256": "f383b2d7a28bd7ebfe347a49001bb8bc656014fcacb25cd1290b6017bf43908f",
-      "size": 2203221,
-      "changelog": "## Нове\n- Індикатори оновлення"
+      "version": "26.12.12",
+      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.12/SABURO_Toolbox_26.12.12.zip",
+      "sha256": "0140dbf3104481ffdb6f17155eb4687995f85044057f97313c6fd52564b5686a",
+      "size": 2258471,
+      "changelog": "## Нове\n- Новий інтерфейс команд, таймерів і модулів\n- Додано нові команди, таймери і модулі\n\n## Виправлено\n- Помилки відображення робочого простору джерела в редакторі скриптів\n\n## Додатково\n- Збільшено розмір іконок анімації на головному екрані"
     }
   },
   "widgets": [
