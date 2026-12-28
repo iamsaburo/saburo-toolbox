@@ -1,13 +1,13 @@
 {
   "format": 1,
-  "sequence": 63,
+  "sequence": 64,
   "app": {
     "windows": {
-      "version": "26.12.14",
-      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.14/SABURO_Toolbox_26.12.14.zip",
-      "sha256": "f2741bc145d3a1dde82a951574154cc204f56dd874bc9bea9b59b64836582692",
-      "size": 2286230,
-      "changelog": "## Виправлено\n- Виправлено помилку команди Спитати ШІ яка не додавалася в StreamElements"
+      "version": "26.12.15",
+      "url": "https://github.com/iamsaburo/saburo-toolbox/releases/download/v26.12.15/SABURO_Toolbox_26.12.15.zip",
+      "sha256": "35fbbf6fdbfb0f04b15384260ec8eb2a7dd67c31faa5773139f6d10a57313267",
+      "size": 2306146,
+      "changelog": "## Нове\n- Покращення інтерфейсу команд, таймерів і модулів\n- Покращення інтерфейсу редакторів віджетів і скриптів\n\n## Виправлено\n- Платформи на яких працює віджет і скрипт показуватимуться в галереї"
     }
   },
   "widgets": [
